@@ -1,0 +1,26 @@
+{
+  "$schema": "https://catalog.lintel.tools/schemas/claude-code/marketplace/latest.json",
+  "name": "lexlane",
+  "metadata": {
+    "description": "Lexlane",
+    "version": "1.0.0",
+    "pluginRoot": "./plugins"
+  },
+  "owner": {
+    "name": "Lexlane",
+    "email": "nik@lexlane.de"
+  },
+  "plugins": [
+    {
+      "name": "essentials",
+      "displayName": "Essentials",
+      "source": "./plugins/essentials",
+      "description": "Erstellen, Lesen und Bearbeiten von Word-, PowerPoint-, Excel- und PDF-Dateien (docx, pptx, xlsx, pdf).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Lexlane",
+        "email": "nik@lexlane.de"
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "essentials",
+  "displayName": "Essentials",
+  "version": "1.0.0",
+  "description": "Erstellen, Lesen und Bearbeiten von Word-, PowerPoint-, Excel- und PDF-Dateien (docx, pptx, xlsx, pdf).",
+  "author": {
+    "name": "Lexlane",
+    "email": "nik@lexlane.de"
+  }
+}
